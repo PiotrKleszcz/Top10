@@ -19,7 +19,7 @@ Rozpocznij od [Wprowadzenia](0x00_2025-Introduction.md), aby zapoznać się ze z
 
 - [Wprowadzenie](0x00_2025-Introduction.md)
 - [O OWASP](0x01_2025-About_OWASP.md)
-- [Czym są zagrożenia dla bezpieczeństwa aplikacji?](0x02_2025-What_are_Application_Security_Risks.md)
+- [Czym jest ryzyko związane z bezpieczeństwem aplikacji?](0x02_2025-What_are_Application_Security_Risks.md)
 - [Tworzenie nowoczesnego programu bezpieczeństwa aplikacji](0x03_2025-Establishing_a_Modern_Application_Security_Program.md)
 
 ### Lista Top 10:2025
