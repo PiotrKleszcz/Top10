@@ -5,7 +5,7 @@ Z założenia OWASP Top 10 ogranicza się do dziesięciu najistotniejszych ryzyk
 Identyfikacja i usuwanie poniższych trzech problemów są zdecydowanie warte wysiłku ze strony organizacji dążących do osiągnięcia dojrzałego programu bezpieczeństwa aplikacji, firm konsultingowych zajmujących się bezpieczeństwem oraz dostawców narzędzi, którzy chcą rozszerzyć zakres pokrycia oferowanych rozwiązań.
 
 
-## X01:2025 Brak odporności aplikacji
+## X01:2025 Brak odporności aplikacji { #x012025-lack-of-application-resilience }
 
 ### Informacje ogólne.
 
@@ -149,7 +149,7 @@ Aby zapobiegać tego rodzaju podatnościom, należy projektować systemy z uwzgl
 * [CWE-1125 Nadmierna powierzchnia ataku](https://cwe.mitre.org/data/definitions/1125.html)
 
 
-## X02:2025 Błędy zarządzania pamięcią
+## X02:2025 Błędy zarządzania pamięcią { #x022025-memory-management-failures }
 
 ### Informacje ogólne.
 
