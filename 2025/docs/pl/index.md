@@ -2,7 +2,7 @@
 
 Witamy w wydaniu OWASP Top 10:2025.
 
-OWASP Top 10 jest standardowym dokumentem podnoszącym świadomość bezpieczeństwa wśród programistów i specjalistów ds. bezpieczeństwa aplikacji webowych. Odzwierciedla szeroki konsensus dotyczący najbardziej krytycznych zagrożeń dla bezpieczeństwa aplikacji webowych.
+OWASP Top 10 jest standardowym dokumentem podnoszącym świadomość bezpieczeństwa wśród programistów i specjalistów ds. bezpieczeństwa aplikacji webowych. Odzwierciedla szeroki konsensus dotyczący najbardziej krytycznych ryzyk związanych z bezpieczeństwem aplikacji webowych.
 
 ## O tym wydaniu
 
