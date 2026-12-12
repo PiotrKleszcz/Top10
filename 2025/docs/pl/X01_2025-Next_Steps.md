@@ -136,7 +136,7 @@ Aby zapobiegać tego rodzaju podatnościom, należy projektować systemy z uwzgl
 * [CWE-628 Wywołanie funkcji z nieprawidłowo określonymi argumentami](https://cwe.mitre.org/data/definitions/628.html)
 * [CWE-642 Zewnętrzna kontrola krytycznych danych stanu](https://cwe.mitre.org/data/definitions/642.html)
 * [CWE-646 Poleganie na nazwie lub rozszerzeniu pliku dostarczonego z zewnątrz](https://cwe.mitre.org/data/definitions/646.html)
-* [CWE-653 Nieprawidłowa izolacja lub izolacja komponentów](https://cwe.mitre.org/data/definitions/653.html)
+* [CWE-653 Nieprawidłowa izolacja ogólna lub izolacja komponentów](https://cwe.mitre.org/data/definitions/653.html)
 * [CWE-656 Poleganie na bezpieczeństwie przez ukrywanie](https://cwe.mitre.org/data/definitions/656.html)
 * [CWE-657 Naruszenie zasad bezpiecznego projektowania](https://cwe.mitre.org/data/definitions/657.html)
 * [CWE-676 Wykorzystywanie potencjalnie niebezpiecznej funkcji](https://cwe.mitre.org/data/definitions/676.html)

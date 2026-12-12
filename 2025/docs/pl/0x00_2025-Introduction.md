@@ -16,7 +16,7 @@ Serdecznie dziękujemy wszystkim, którzy przekazali dane oraz podzielili się s
 * [A01:2025 - Niewłaściwa kontrola dostępu](A01_2025-Broken_Access_Control.md)
 * [A02:2025 - Nieprawidłowa konfiguracja zabezpieczeń](A02_2025-Security_Misconfiguration.md)
 * [A03:2025 - Naruszenia bezpieczeństwa łańcucha dostaw oprogramowania](A03_2025-Software_Supply_Chain_Failures.md)
-* [A04:2025 - Błędy kryptograficzne](A04_2025-Cryptographic_Failures.md)==
+* [A04:2025 - Błędy kryptograficzne](A04_2025-Cryptographic_Failures.md)
 * [A05:2025 - Wstrzykiwanie](A05_2025-Injection.md)
 * [A06:2025 - Niebezpieczny projekt](A06_2025-Insecure_Design.md)
 * [A07:2025 - Błędy uwierzytelniania](A07_2025-Authentication_Failures.md)
